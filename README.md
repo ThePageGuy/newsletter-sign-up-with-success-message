@@ -35,8 +35,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub]()
-- Live Site URL: [Demo]()
+- Solution URL: [GitHub](https://github.com/ThePageGuy/newsletter-sign-up-with-success-message)
+- Live Site URL: [Demo](https://thepageguy.github.io/newsletter-sign-up-with-success-message/)
 
 ## My process
 
