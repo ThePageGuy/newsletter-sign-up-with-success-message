@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>
+    Frontend Mentor | Newsletter sign-up form with success message
+  </title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main class="newsletter" aria-labelledby="newsletter-title">
+    <!-- Newsletter Form -->
+    <section class="newsletter__content" id="content">
+      <!-- Image -->
+      <picture class="newsletter__picture">
+        <source media="(min-width: 992px)" srcset="assets/images/illustration-sign-up-desktop.svg">
+        <source media="(min-width: 768px)" srcset="assets/images/illustration-sign-up-tablet.svg">
+        <img class="newsletter__image" src="assets/images/illustration-sign-up-mobile.svg" alt="">
+      </picture>
+      <!-- Body -->
+      <div class="newsletter__body">
+        <h1 class="newsletter__title" id="newsletter-title">
+          Stay updated!
+        </h1>
+        <p class="newsletter__description">
+          Join 60,000+ product managers receiving monthly updates on:
+        </p>
+        <!-- List -->
+        <ul class="newsletter__list">
+          <li class="newsletter__list-item">
+            Product discovery and building what matters
+          </li>
+          <li class="newsletter__list-item">
+            Measuring to ensure updates are a success
+          </li>
+          <li class="newsletter__list-item">
+            And much more!
+          </li>
+        </ul>
+        <!-- Form -->
+        <form class="newsletter-form" id="form" action="#" novalidate>
+          <div class="newsletter-form__field">
+            <!-- Label Row -->
+            <div class="newsletter-form__header">
+              <label class="newsletter-form__label" for="email">
+                Email address
+              </label>
+              <p class="newsletter-form__error" id="email-error" aria-live="polite" hidden>
+                Valid email required
+              </p>
+            </div>
+            <!-- Input -->
+            <input class="newsletter-form__input" type="email" id="email" name="email" placeholder="email@company.com" autocomplete="email" required aria-describedby="email-error">
+          </div>
+          <!-- Submit -->
+          <button class="newsletter-form__button" type="submit">
+            Subscribe to monthly newsletter
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- Success Message -->
+    <section class="success-message" id="success" aria-labelledby="success-title" hidden>
+      <div class="success-message__meta">
+        <img class="success-message__icon" src="assets/images/icon-success.svg" alt="">
+        <h2 class="success-message__title" id="success-title" tabindex="-1">
+          Thanks for subscribing!
+        </h2>
+        <p class="success-message__description">
+          A confirmation email has been sent to <strong class="success-message__email" id="message-email"></strong>.
+          Please open it and click the button inside to confirm your subscription.
+        </p>
+      </div>
+      <button class="success-message__button" id="reset-btn" type="button">
+        Dismiss message
+      </button>
+    </section>
+  </main>
+</body>
+</html>
